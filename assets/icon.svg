@@ -1,0 +1,21 @@
+<svg width="192" height="192" viewBox="0 0 192 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="4" y="4" width="184" height="184" rx="45" fill="white"/>
+<rect x="4" y="4" width="184" height="184" rx="45" stroke="white" stroke-width="8"/>
+<g clip-path="url(#clip0_2144_201)">
+<rect x="8" y="8.00002" width="176" height="176" rx="42.33" fill="white"/>
+<rect x="8" y="8.00002" width="53.7778" height="53.7778" fill="#1B68EB"/>
+<rect x="69.1108" y="7.99997" width="53.7778" height="53.7778" fill="#1B68EB"/>
+<rect x="130.222" y="8.00002" width="53.7778" height="53.7778" fill="#1B68EB"/>
+<rect x="8" y="69.1111" width="53.7778" height="53.7778" fill="#3B3B3B"/>
+<rect x="69.1108" y="69.1111" width="53.7778" height="53.7778" fill="#D2DBE7"/>
+<rect x="130.222" y="69.1111" width="53.7778" height="53.7778" fill="#3B3B3B"/>
+<rect x="8" y="130.222" width="53.7778" height="53.7778" fill="#D2DBE7"/>
+<rect x="69.1108" y="130.222" width="53.7778" height="53.7778" fill="#3B3B3B"/>
+<rect x="130.222" y="130.222" width="53.7778" height="53.7778" fill="#D2DBE7"/>
+</g>
+<defs>
+<clipPath id="clip0_2144_201">
+<rect x="8" y="8.00002" width="176" height="176" rx="42.33" fill="white"/>
+</clipPath>
+</defs>
+</svg>
